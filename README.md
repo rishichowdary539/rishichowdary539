@@ -2,7 +2,7 @@
 
 [Portfolio](https://rishichowdary539.github.io/) · [Resume](https://rishichowdary539.github.io/Rishi_Kollu_AI_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/rishi-kollu-b65a6a249/) · [Email](mailto:kollurishi333@gmail.com)
 
-I'm **Rishi**, a Data Scientist at **ArshGyan LLP** in Hyderabad, India. I build tools for people who need to check a model's work. Sometimes that means pointing an engineer to a passage in an aerospace standard. Other times it means outlining a small object in a runway image.
+I'm **Rishi**, a Data Scientist at **ArshGyan LLP** in Hyderabad, India. I build machine learning tools in Python. I’m especially interested in what happens when a model gets something wrong and how to make that easier to spot.
 
 ### Code you can explore
 
@@ -12,21 +12,17 @@ A Python project that retrieves similar email conversations and uses them to dra
 **[My portfolio](https://github.com/rishichowdary539/rishichowdary539.github.io)**  
 A static site built with HTML, CSS and JavaScript. The landscape on the homepage is a grid of points drawn on a canvas. The animation pauses when it leaves the screen.
 
-### Selected work at ArshGyan
+### What I do at ArshGyan
 
-| Project | What I worked on |
-| --- | --- |
-| Requirements review | Combined local Qwen inference with standards retrieval and rules. Selective routing reduced model requests from 52 to 7 in a development replay, with the same final wording. |
-| Runway inspection | Worked on object detection, segmentation and an image API. The prototype found 44 of 48 labeled objects with two extra detections on 45 development images. |
-| Medical imaging | Built a DICOM viewer for inspecting CT slices alongside series-level predictions and Grad-CAM heatmaps. |
-| Industrial analytics | Used pressure and vibration features from 173,730 readings to group pump operating conditions and flag unusual readings for review. |
-
-The company code and datasets are private. [Read the case studies](https://rishichowdary539.github.io/#work) for the methods, results and limitations.
+- **Data analysis:** I use SQL and pandas to check class balance and investigate unusual observations before training.
+- **Computer vision:** I train image classifiers and object detectors, then review missed cases and false positives.
+- **Language models:** I connect retrieval to generation and check whether the source text supports the response.
+- **Applications:** I build inference APIs and interactive views so colleagues can inspect predictions alongside the inputs.
 
 ### Tools I use
 
 - **Data analysis:** Python, SQL, PostgreSQL, pandas, NumPy, scikit-learn
-- **Computer vision:** PyTorch, TensorFlow, OpenCV, pydicom
-- **Language models and applications:** Qwen, Ollama, RAG, Streamlit, pytest
+- **Computer vision:** PyTorch, TensorFlow, OpenCV
+- **Language models and applications:** RAG, sentence embeddings, Streamlit, pytest
 
 I'm interested in applied AI, machine learning and solutions engineering roles. Outside work, I like exploring old architecture and playing badminton and cricket.
